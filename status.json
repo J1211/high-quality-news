@@ -1,9 +1,9 @@
 {
-  "last_run_utc": "2026-11-22 03:16 UTC",
-  "scanned": 44,
-  "local_filtered": 18,
+  "last_run_utc": "2026-12-12 01:36 UTC",
+  "scanned": 93,
+  "local_filtered": 51,
   "ai_evaluated": 24,
-  "accepted": 9,
+  "accepted": 15,
   "model": "gemini:gemini-3.6-flash",
   "healthy": true
 }
